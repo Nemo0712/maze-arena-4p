@@ -78,4 +78,4 @@ python build_installer.py   # 需要 PyInstaller 6+，生成 release/MazeArena.e
 
 ## 许可证
 
-[MIT](LICENSE) — 由 AI 创作，欢迎用于课程设计学习与二次开发；使用时请保留 AI 创作声明。
+[MITNC-1.0 (MIT + NO CLAUDE)](LICENSE) — 由 AI 创作，欢迎用于课程设计学习与二次开发；使用时请保留 AI 创作声明。
