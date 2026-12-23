@@ -1,0 +1,9 @@
+.workbuddy/
+__pycache__/
+*.py[cod]
+build_tmp/
+*.spec
+release/
+data/
+install_test*/
+*.log
